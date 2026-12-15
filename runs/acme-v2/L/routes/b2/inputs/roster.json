@@ -1,0 +1,30 @@
+{
+ "source_exclusions": "runs/acme-v2/L/routes/exclusions_per_type.csv",
+ "models_left": {
+  "AF": 11,
+  "NR": 11,
+  "P1": 9,
+  "P2a": 1,
+  "P2b": 0,
+  "P2c": 2,
+  "P2d": 1,
+  "P3": 6,
+  "P4": 0,
+  "QA": 6
+ },
+ "decomposed": [
+  "AF",
+  "NR",
+  "P1",
+  "P3",
+  "QA"
+ ],
+ "not_decomposed": {
+  "P2a": 1,
+  "P2b": 0,
+  "P2c": 2,
+  "P2d": 1,
+  "P4": 0
+ },
+ "min_models": 3
+}

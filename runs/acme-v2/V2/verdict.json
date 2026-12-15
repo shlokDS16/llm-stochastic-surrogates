@@ -1,0 +1,8 @@
+{
+ "rule": "every cell with n >= 100: agreement >= 0.99 (canonical and non-canonical)",
+ "n_strings": 168895,
+ "overall_agreement": 1.0,
+ "failing_cells": [],
+ "models_done": 14,
+ "verdict": "PASS"
+}

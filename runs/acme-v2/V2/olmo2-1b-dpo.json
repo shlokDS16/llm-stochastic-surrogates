@@ -1,0 +1,186 @@
+{
+ "model": "olmo2-1b-dpo",
+ "cells": {
+  "P1": {
+   "n": 1616,
+   "agree": 1616,
+   "n_nc": 292,
+   "agree_nc": 292,
+   "retok_changed": 0,
+   "too_long": 0,
+   "record_mismatch": 0,
+   "prose_dev": 5,
+   "close": {
+    "eos": 1486,
+    "decided": 81,
+    "dead": 45,
+    "horizon": 4
+   }
+  },
+  "P2a": {
+   "n": 808,
+   "agree": 808,
+   "n_nc": 85,
+   "agree_nc": 85,
+   "retok_changed": 0,
+   "too_long": 0,
+   "record_mismatch": 0,
+   "prose_dev": 0,
+   "close": {
+    "dead": 314,
+    "eos": 471,
+    "decided": 23
+   }
+  },
+  "P2b": {
+   "n": 808,
+   "agree": 808,
+   "n_nc": 109,
+   "agree_nc": 109,
+   "retok_changed": 0,
+   "too_long": 0,
+   "record_mismatch": 0,
+   "prose_dev": 0,
+   "close": {
+    "dead": 377,
+    "eos": 417,
+    "decided": 14
+   }
+  },
+  "P2c": {
+   "n": 808,
+   "agree": 808,
+   "n_nc": 132,
+   "agree_nc": 132,
+   "retok_changed": 0,
+   "too_long": 0,
+   "record_mismatch": 0,
+   "prose_dev": 0,
+   "close": {
+    "dead": 176,
+    "eos": 605,
+    "decided": 27
+   }
+  },
+  "P2d": {
+   "n": 808,
+   "agree": 808,
+   "n_nc": 117,
+   "agree_nc": 117,
+   "retok_changed": 0,
+   "too_long": 0,
+   "record_mismatch": 0,
+   "prose_dev": 0,
+   "close": {
+    "eos": 558,
+    "dead": 229,
+    "decided": 20,
+    "horizon": 1
+   }
+  },
+  "P3": {
+   "n": 808,
+   "agree": 808,
+   "n_nc": 27,
+   "agree_nc": 27,
+   "retok_changed": 0,
+   "too_long": 0,
+   "record_mismatch": 0,
+   "prose_dev": 0,
+   "close": {
+    "eos": 591,
+    "dead": 213,
+    "decided": 4
+   }
+  },
+  "P4": {
+   "n": 808,
+   "agree": 808,
+   "n_nc": 68,
+   "agree_nc": 68,
+   "retok_changed": 0,
+   "too_long": 0,
+   "record_mismatch": 0,
+   "prose_dev": 0,
+   "close": {
+    "decided": 103,
+    "eos": 436,
+    "dead": 269
+   }
+  },
+  "AF": {
+   "n": 1600,
+   "agree": 1600,
+   "n_nc": 222,
+   "agree_nc": 222,
+   "retok_changed": 0,
+   "too_long": 0,
+   "record_mismatch": 0,
+   "prose_dev": 0,
+   "close": {
+    "eos": 1110,
+    "decided": 459,
+    "dead": 31
+   }
+  },
+  "QA": {
+   "n": 1600,
+   "agree": 1600,
+   "n_nc": 12,
+   "agree_nc": 12,
+   "retok_changed": 0,
+   "too_long": 0,
+   "record_mismatch": 0,
+   "prose_dev": 0,
+   "close": {
+    "dead": 415,
+    "eos": 1155,
+    "decided": 30
+   }
+  },
+  "NR": {
+   "n": 2400,
+   "agree": 2400,
+   "n_nc": 407,
+   "agree_nc": 407,
+   "retok_changed": 0,
+   "too_long": 0,
+   "record_mismatch": 0,
+   "prose_dev": 0,
+   "close": {
+    "eos": 2077,
+    "decided": 274,
+    "dead": 49
+   }
+  }
+ },
+ "disagreements": [],
+ "hedges": {
+  "P2a": {
+   "n": 808,
+   "nondigit": 350,
+   "nondigit_accepted": 35
+  },
+  "P2b": {
+   "n": 808,
+   "nondigit": 411,
+   "nondigit_accepted": 34
+  },
+  "P2c": {
+   "n": 808,
+   "nondigit": 187,
+   "nondigit_accepted": 11
+  },
+  "P2d": {
+   "n": 808,
+   "nondigit": 289,
+   "nondigit_accepted": 58
+  },
+  "P4": {
+   "n": 808,
+   "nondigit": 566,
+   "nondigit_accepted": 297
+  }
+ },
+ "seconds": 1.6
+}

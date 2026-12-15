@@ -1,0 +1,28 @@
+{
+ "model": "qwen2.5-14b-instruct",
+ "repo": "Qwen/Qwen2.5-14B-Instruct",
+ "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+ "quant": "nf4_saved",
+ "torch": "2.11.0+cu128",
+ "transformers": "5.20.0",
+ "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+ "load_seconds": 26.5,
+ "git_sha": "95c604f1561333a43de14b4f28f7b075d97541cf",
+ "r2_sha256": "81cee6a755aafbb1f0048c5fb0fae63497573cd7d3d69932a3eb8cac2bb8553f",
+ "eos": [
+  151643,
+  151645
+ ],
+ "H": 24,
+ "temps": [
+  0.3,
+  0.7,
+  1.0,
+  1.5
+ ],
+ "started": "2026-12-15T09:34:50",
+ "ram_after_load": {
+  "avail_phys_gb": 8.46,
+  "avail_commit_gb": 8.71
+ }
+}

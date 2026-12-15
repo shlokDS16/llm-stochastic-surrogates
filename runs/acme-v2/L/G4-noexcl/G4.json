@@ -1,0 +1,145 @@
+{
+ "rule": {
+  "slope": [
+   0.9,
+   1.1
+  ],
+  "z_sd_max": 1.3,
+  "T": [
+   0.7,
+   1.0
+  ],
+  "W": [
+   "W0",
+   "W1",
+   "W2",
+   "W3"
+  ],
+  "F": "F0",
+  "n_per_condition": 50
+ },
+ "effects": "C:\\Users\\Shlok\\Downloads\\Thenboli ma'am review paper\\runs\\acme-v2\\L\\outcomes\\effects.csv",
+ "exclusions": [],
+ "n_cells": 1568,
+ "n_usable": 1565,
+ "verdict": {
+  "granite-3.3-2b-instruct": {
+   "status": "fail",
+   "failing_types": [
+    "binary: slope 1.001, z SD 1.415",
+    "numeric: slope 1.003, z SD 1.757"
+   ],
+   "not_evaluable": []
+  },
+  "granite-3.3-8b-instruct": {
+   "status": "fail",
+   "failing_types": [
+    "binary: slope 0.997, z SD 1.575",
+    "numeric: slope 1.014, z SD 3.371",
+    "rating: slope 0.977, z SD 1.376"
+   ],
+   "not_evaluable": []
+  },
+  "mistral-7b-instruct-v0.3": {
+   "status": "fail",
+   "failing_types": [
+    "numeric: slope 1.017, z SD 152.021"
+   ],
+   "not_evaluable": []
+  },
+  "olmo2-13b-instruct": {
+   "status": "fail",
+   "failing_types": [
+    "numeric: slope 1.033, z SD 2.737",
+    "rating: slope 0.687, z SD 0.975"
+   ],
+   "not_evaluable": []
+  },
+  "olmo2-1b-dpo": {
+   "status": "fail",
+   "failing_types": [
+    "rating: slope 1.177, z SD 1.037"
+   ],
+   "not_evaluable": []
+  },
+  "olmo2-1b-instruct": {
+   "status": "pass",
+   "failing_types": [],
+   "not_evaluable": []
+  },
+  "olmo2-1b-sft": {
+   "status": "pass",
+   "failing_types": [],
+   "not_evaluable": []
+  },
+  "olmo2-7b-instruct": {
+   "status": "fail",
+   "failing_types": [
+    "rating: slope 0.868, z SD 1.052"
+   ],
+   "not_evaluable": []
+  },
+  "phi4-mini-instruct": {
+   "status": "fail",
+   "failing_types": [
+    "numeric: slope 0.063, z SD 2.880"
+   ],
+   "not_evaluable": []
+  },
+  "qwen2.5-0.5b-instruct": {
+   "status": "pass",
+   "failing_types": [],
+   "not_evaluable": []
+  },
+  "qwen2.5-1.5b-instruct": {
+   "status": "fail",
+   "failing_types": [
+    "numeric: slope 1.008, z SD 1.422",
+    "rating: slope 1.204, z SD 0.935"
+   ],
+   "not_evaluable": []
+  },
+  "qwen2.5-14b-instruct": {
+   "status": "fail",
+   "failing_types": [
+    "numeric: slope 1.032, z SD 3.046"
+   ],
+   "not_evaluable": []
+  },
+  "qwen2.5-7b-instruct": {
+   "status": "fail",
+   "failing_types": [
+    "numeric: slope 0.977, z SD 183.802"
+   ],
+   "not_evaluable": []
+  },
+  "smollm2-1.7b-instruct": {
+   "status": "fail",
+   "failing_types": [
+    "numeric: slope 0.715, z SD 0.988",
+    "rating: slope -0.703, z SD 0.971"
+   ],
+   "not_evaluable": []
+  }
+ },
+ "models_pass": [
+  "olmo2-1b-instruct",
+  "olmo2-1b-sft",
+  "qwen2.5-0.5b-instruct"
+ ],
+ "models_fail": [
+  "granite-3.3-2b-instruct",
+  "granite-3.3-8b-instruct",
+  "mistral-7b-instruct-v0.3",
+  "olmo2-13b-instruct",
+  "olmo2-1b-dpo",
+  "olmo2-7b-instruct",
+  "phi4-mini-instruct",
+  "qwen2.5-1.5b-instruct",
+  "qwen2.5-14b-instruct",
+  "qwen2.5-7b-instruct",
+  "smollm2-1.7b-instruct"
+ ],
+ "models_incomplete": [],
+ "G4_complete": true
+}

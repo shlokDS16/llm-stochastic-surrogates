@@ -1,0 +1,13 @@
+r2_outcomes self-test, 2026-12-14T23:08:56, synthetic records only, no model, no GPU
+
+== mutation check: rating direction swapped in r2_outcomes.value_rule (then restored) ==
+FAILED analysis/acme_v2/tests/test_r2_outcomes.py::test_rating_canonical_direction[P3-forward-4.25]
+FAILED analysis/acme_v2/tests/test_r2_outcomes.py::test_rating_canonical_direction[P3-reversed-5.75]
+FAILED analysis/acme_v2/tests/test_r2_outcomes.py::test_rating_canonical_direction[QA-forward-5.75]
+FAILED analysis/acme_v2/tests/test_r2_outcomes.py::test_rating_canonical_direction[QA-reversed-4.25]
+FAILED analysis/acme_v2/tests/test_r2_outcomes.py::test_mutation_wrong_rating_direction_would_fail_the_hand_test
+5 failed, 26 passed in 5.21s
+
+== after restore ==
+......................................................                   [100%]
+54 passed in 24.13s

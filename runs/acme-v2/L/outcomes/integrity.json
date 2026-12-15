@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "tolerance": 1e-06,
+ "n_models": 14,
+ "n_records": 4200,
+ "n_rows": 16800,
+ "r2_sha256": [
+  "81cee6a755aafbb1f0048c5fb0fae63497573cd7d3d69932a3eb8cac2bb8553f"
+ ],
+ "failures": {},
+ "warnings": {},
+ "bounds_missing_for_items": []
+}
